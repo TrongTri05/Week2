@@ -1,0 +1,8 @@
+POST http://localhost:8080/api/tasks
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3Njg4NzU1ODAsInJvbGUiOiJ1c2VyIiwidXNlcl9pZCI6ImFlMjkwMTVjLWEyY2EtMDU0Yy04YTQ5LThlY2Q3OWFiYmI3NCJ9.a0DcQvHRqHfGKxRY94uRa0_-Nf2YCEQh616rstQry-Q
+Content-Type: application/json
+
+{
+  "title": "Hoàn thành Week 2",
+  "description": "Test API"
+}
